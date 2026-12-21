@@ -1,6 +1,3 @@
-这是干净、完整、可直接复制覆盖保存的主仓库 **`README.md`**（英文主版，已嵌入全部 3 个正式 DOI：Zenodo / Kaggle / Hugging Face，不含任何多余标记）：
-
-```markdown
 [English](./README.md) | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [Français](./README.fr.md) | [Español](./README.es.md)
 
 # SuperCalculator Hub (`www.supercalculator.top`)
